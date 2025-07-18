@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "realite"
+version = "0.1.0"
+description = ""
+authors = ["Antonis Klironomos <antonisklironomos@gmail.com>"]
+readme = "README.md"
+packages = [{ include = "experiments" }]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+pykeen = { path = "pykeen-with-realite/" }
+matplotlib = "^3.8.2"
+ipykernel = "^6.29.5"
+
+[tool.poetry.plugins."pykeen.datasets"]
+yago15kliteral = "datasets.yago15k:YAGO15KLiteral"
+fb15k237literal = "datasets.fb15k237:FB15K237Literal"
+fb15k237syntheticliteralevaluation = "datasets.fb15k237_synthetic_lit_eval:FB15K237SyntheticLiteralEvaluation"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

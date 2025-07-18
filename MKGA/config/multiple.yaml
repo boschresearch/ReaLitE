@@ -1,0 +1,29 @@
+defaults:
+  - dataload: dataload
+  - aug_method: methods
+  - aug_approach: approach
+  - embed: embed
+  - evaluate: evaluate
+  - pipeline: default
+  - _self_
+file_paths:
+  preprocessed: data/preprocessed
+  embedded: data/embedded
+  predicted: data/predicted
+schedule:
+  dataload:
+    - dmg777k_numbers_and_dates_separate
+    # - mdgenre_numbers_and_dates_separate
+    # - amplus_numbers_and_dates_separate
+    # - dmgfull_numbers_and_dates_separate
+
+  augment:
+    - InAll # don't alter dataset, as the desired processing is performed during dataload for models with suffix "numbers_and_dates_separate"
+
+  embed:
+    - TransEReaLitE
+    - TransEReaLitEGated
+    - DistMultReaLitE
+    - DistMultReaLitEGated
+  iterations: 1
+

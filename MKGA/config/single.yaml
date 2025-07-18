@@ -1,0 +1,32 @@
+defaults:
+  - dataload: dataload
+  - aug_method: methods
+  - aug_approach: approach
+  - embed: embed
+  - evaluate: evaluate
+  - _self_
+
+file_paths:
+  preprocessed: data/preprocessed
+  embedded: data/embedded
+  predicted: data/predicted
+
+pipeline:
+  # dataload: dmg777k
+  dataload: amplus
+  # dataload: dmgfull
+  # dataload: dmg777k_numbers_and_dates_separate
+  # dataload: amplus_numbers_and_dates_separate
+  # dataload: dmgfull_numbers_and_dates_separate
+  # dataload: mdgenre_numbers_and_dates_separate
+  # augment: InAll
+  augment: MKGA_NUMBERS_AND_DATES
+  # augment: InAll
+  # augment: propConst_LOF
+  embed: TransE
+  # embed: DistMultReaLitEGated
+  evaluate: 
+    - SVM
+    - KNN
+
+

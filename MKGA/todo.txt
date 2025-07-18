@@ -1,0 +1,2 @@
+1. Add TransE and DistMult variations of my model to embed.yaml and embed.py
+2. Add to embed.yaml hyperparameters taken from previous training on other datasets (not ideal but good for quick results)

@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "_stopper_comment": "While the original config had 500, early stopping will now switch it to 245",
+    "_stopper_kwargs_removed_comment": "stopper_kwargs config removed after HPO: {'metric': 'inverse_harmonic_mean_rank', 'frequency': 5, 'patience': 10, 'relative_delta': 0.002}",
+    "best_trial_evaluation": 0.304392009973526,
+    "best_trial_number": 37,
+    "git_hash": "a7d41dd6",
+    "version": "1.10.2-dev"
+  },
+  "pipeline": {
+    "dataset": "fb15k237syntheticliteralevaluation",
+    "dataset_kwargs": {
+      "create_inverse_triples": false
+    },
+    "evaluator": "rankbased",
+    "filter_validation_when_testing": true,
+    "loss": "crossentropy",
+    "model": "distmultrealite",
+    "model_kwargs": {
+      "aggregation": "all_learnable",
+      "embedding_dim": 200,
+      "input_dropout": 0.5
+    },
+    "optimizer": "adam",
+    "optimizer_kwargs": {
+      "lr": 0.0013276453841016894
+    },
+    "training_kwargs": {
+      "batch_size": 384,
+      "drop_last": true,
+      "label_smoothing": 0.1266822458720529,
+      "num_epochs": 245,
+      "num_workers": 4,
+      "worker_init_fn": "literale_worker_init"
+    },
+    "training_loop": "symmetriclcwa"
+  }
+}

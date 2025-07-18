@@ -1,0 +1,27 @@
+defaults:
+  - dataload: dataload
+  - aug_method: methods
+  - aug_approach: approach
+  - embed: embed
+  - evaluate: evaluate
+  - pipeline: default
+  - _self_
+file_paths:
+  preprocessed: data/preprocessed
+  embedded: data/embedded
+  predicted: data/predicted
+schedule:
+  dataload:
+    - dmg777k
+    - mdgenre
+    - amplus
+    - dmgfull
+
+  augment:
+    - MKGA_NUMBERS_AND_DATES
+
+  embed:
+    - TransE
+    - DistMult
+  iterations: 1
+
