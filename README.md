@@ -136,10 +136,19 @@ For a list of open source components included in this project, see the file [3rd
 If you use our software in your scientific work, please cite our paper:
 
 ```
-@article{klironomos2025realite,
-  title={ReaLitE: Enrichment of Relation Embeddings in Knowledge Graphs using Numeric Literals},
-  author={Klironomos, Antonis and Zhou, Baifan and Zheng, Zhuoxun and Mohamed, Gad-Elrab and Paulheim, Heiko and Kharlamov, Evgeny},
-  journal={arXiv preprint arXiv:2504.00852},
-  year={2025}
+@inproceedings{klironomos2025realite,
+    author = {Klironomos, Antonis and Zhou, Baifan and Zheng, Zhuoxun and Mohamed, Gad-Elrab and Paulheim, Heiko and Kharlamov, Evgeny},
+    title = {ReaLitE: Enrichment of&nbsp;Relation Embeddings in&nbsp;Knowledge Graphs Using Numeric Literals},
+    year = {2025},
+    isbn = {978-3-031-94574-8},
+    publisher = {Springer-Verlag},
+    address = {Berlin, Heidelberg},
+    url = {https://doi.org/10.1007/978-3-031-94575-5_3},
+    doi = {10.1007/978-3-031-94575-5_3},
+    abstract = {Most knowledge graph embedding (KGE) methods tailored for link prediction focus on the entities and relations in the graph, giving little attention to other literal values, which might encode important information. Therefore, some literal-aware KGE models attempt to either integrate numerical values into the embeddings of the entities or convert these numerics into entities during preprocessing, leading to information loss. Other methods concerned with creating relation-specific numerical features assume completeness of numerical data, which does not apply to real-world graphs. In this work, we propose ReaLitE, a novel relation-centric KGE model that dynamically aggregates and merges entities’ numerical attributes with the embeddings of the connecting relations. ReaLitE is designed to complement existing conventional KGE methods while supporting multiple variations for numerical aggregations, including a learnable method. We comprehensively evaluated the proposed relation-centric embedding using several benchmarks for link prediction and node classification tasks. The results showed the superiority of ReaLitE (Pronounced as “reality”, code: ) over the state of the art in both tasks.},
+    booktitle = {The Semantic Web: 22nd European Semantic Web Conference, ESWC 2025, Portoroz, Slovenia, June 1–5, 2025, Proceedings, Part I},
+    pages = {41–58},
+    numpages = {18},
+    location = {Portoroz, Slovenia}
 }
 ```
